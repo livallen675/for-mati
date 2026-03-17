@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3 YEARS💍3️⃣💻</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300&display=swap" rel="stylesheet">
+
+<style>
+body {
+    background-color: #e47777ba; /* soft pink */
+    color: #3a3a3a;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 80px;
+    color: #b03052;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: #a01c40;
+}
+
+p {
+    font-family: 'Great Vibes', cursive;
+    font-size: 20px;
+    max-width: 500px;
+    margin: 15px auto;
+    line-height: 1.6;
+}
+
+.clickable-song {
+    width: 200px;
+    border-radius: 15px;
+    cursor: pointer;
+    display: block;
+    margin: 25px auto;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.clickable-song:hover {
+    transform: scale(1.08);
+}
+
+.your-photo {
+    width: 600px;
+    border-radius: 15px;
+    margin: 20px auto;
+    display: block;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* SoundCloud player container */
+#player {
+    margin: 20px auto;
+}
+</style>
+</head>
+<body>
+
+<h1>Happy 3 years sweetheart</h1>
+<h2>I love you bunny♡</h2>
+<!-- Personal photo -->
+<img src="IMG_8132.jpeg" alt="Me!" class="your-photo">
+<!-- Song picture -->
+ 
+<img src="artworks-MlBGLpm4UdQY-0-t500x500.jpg" alt="Pretend Lovers" class="clickable-song" onclick="playSong()">
+
+
+
+<!-- Love letter -->
+<p>
+Dear my sweet baby, i love you so much and i want to be with you forever you always know how to make me smile and laugh when i feel very sad i dont know what i would do without you i want to be with you for the rest of my life you bring my so much joy i cannot belive w ehave been togther 1095 days it is crazy to me and i am forever lucky you have never ever given up on me we could litreally b e sitting in silence but i am still so happy to be around you and your company justr makes me feel so safe like nobody in this world could hurt me i always feel so at peace you make me a. better person mati and for that i thank you 1 millionnn times, we have had so many special memories like going to the snow in hotham, going on our be road trip up the coast i dont think you know how much it meant to me and how special it was to go on a trip like that i never have gotten to do that before bcs of my parents and sister and it was so like i felt so close and to know we could spend all that time togther it just makes me so confident in the future we can do this and be the best team ever
+</p>
+
+
+<!-- SoundCloud player container -->
+<div id="player"></div>
+
+<script>
+function playSong() {
+    document.getElementById("player").innerHTML = `
+    <iframe width="100%" height="166" scrolling="no" frameborder="no"
+    allow="autoplay"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/montellfish/pretend-lovers&auto_play=true">
+    </iframe>`;
+}
+</script>
+
+</body>
+</html>
